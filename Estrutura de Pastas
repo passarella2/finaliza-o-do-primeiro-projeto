@@ -1,0 +1,9 @@
+
+├── index.html   
+├── checkout.html    
+├── css/
+│   ├── style.css     
+│   └── checkout-style.css 
+└── js/
+    ├── script.js 
+    └── checkout-script.js
